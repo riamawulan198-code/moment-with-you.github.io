@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Every Moment With You 🤍</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+min-height:100vh;
+overflow-y:auto;
+background:
+linear-gradient(
+180deg,
+#020617,
+#0f172a,
+#172554,
+#1e3a8a
+);
+}
+
+/* BINTANG */
+
+.stars{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+overflow:hidden;
+pointer-events:none;
+z-index:1;
+}
+
+.shooting-star{
+position:absolute;
+width:2px;
+height:120px;
+background:linear-gradient(
+to bottom,
+rgba(255,255,255,1),
+transparent
+);
+transform:rotate(45deg);
+animation:fall linear infinite;
+}
+
+@keyframes fall{
+0%{
+transform:
+translateY(-100px)
+translateX(0)
+rotate(45deg);
+opacity:1;
+}
+
+100%{
+transform:
+translateY(120vh)
+translateX(350px)
+rotate(45deg);
+opacity:0;
+}
+}
+
+/* PAGE */
+
+.page{
+display:none;
+min-height:100vh;
+justify-content:center;
+align-items:center;
+padding:20px;
+position:relative;
+z-index:2;
+}
+
+.active{
+display:flex;
+}
+
+/* CARD */
+
+.card{
+background:rgba(255,255,255,.08);
+backdrop-filter:blur(20px);
+border:1px solid rgba(255,255,255,.15);
+
+padding:25px;
+border-radius:30px;
+
+max-width:400px;
+width:100%;
+
+max-height:85vh;
+overflow-y:auto;
+
+text-align:center;
+
+box-shadow:
+0 0 25px rgba(59,130,246,.3),
+0 0 60px rgba(59,130,246,.15);
+}
+
+h1{
+font-size:28px;
+color:#dbeafe;
+margin-bottom:15px;
+}
+
+h2{
+font-size:22px;
+color:#bfdbfe;
+margin-bottom:15px;
+}
+
+p{
+color:#f8fafc;
+font-size:14px;
+line-height:1.9;
+margin-bottom:15px;
+}
+
+img{
+width:100%;
+border-radius:20px;
+margin-bottom:15px;
+}
+
+button{
+padding:14px 35px;
+border:none;
+border-radius:40px;
+background:
+linear-gradient(
+45deg,
+#2563eb,
+#60a5fa
+);
+color:white;
+font-weight:600;
+cursor:pointer;
+}
+
+button:hover{
+transform:scale(1.05);
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="stars" id="stars"></div>
+
+<audio id="bgm" controls loop>
+<source src="terpukau.mp3" type="audio/mpeg">
+</audio>
+
+<!-- HALAMAN 1 -->
+
+<div class="page active">
+
+<div class="card">
+
+<h1>Every Moment With You 🤍</h1>
+
+<img src="kita1.jpeg">
+
+<p>
+Halo sayangku, Aditya.
+
+Website kecil ini aku buat khusus untukmu.
+
+Mungkin website ini sederhana,
+tetapi setiap kata yang ada di dalamnya
+ditulis dengan tulus karena semuanya
+berisi tentang kita.
+
+Tentang bagaimana semesta mempertemukan kita
+di akhir bulan Oktober.
+
+Tentang seseorang yang awalnya asing,
+kemudian menjadi seseorang yang begitu berarti.
+
+Terima kasih sudah hadir dalam hidupku.
+
+🤍
+
+Aditya & Risma
+</p>
+
+<button onclick="startStory()">
+🎵 Mulai Cerita ✨
+</button>
+
+</div>
+
+</div>
+
+<!-- HALAMAN 2 -->
+
+<div class="page">
+
+<div class="card">
+
+<h2>The Beginning 🍂</h2>
+
+<img src="kita5.jpeg">
+
+<p>
+Semua bermula di akhir bulan Oktober.
+
+Saat itu kita dipertemukan melalui Telegram.
+
+Awalnya hanya sebuah sapaan sederhana,
+percakapan biasa seperti kebanyakan orang.
+
+Tidak ada yang tahu bahwa perkenalan kecil itu
+akan menjadi awal dari cerita yang begitu berharga.
+
+Hari demi hari berlalu.
+
+Kita mulai saling mengenal,
+bertukar cerita,
+dan berbagi banyak hal tentang kehidupan.
+
+Perlahan,
+aku mulai menyadari bahwa
+aku selalu menunggu pesan darimu.
+</p>
+
+<button onclick="nextPage()">
+Lanjut ✨
+</button>
+
+</div>
+
+</div>
+
+<!-- HALAMAN 3 -->
+
+<div class="page">
+
+<div class="card">
+
+<h2>Getting Closer 🤍</h2>
+
+<img src="kita3.jpeg">
+
+<p>
+Hari demi hari berlalu.
+
+Kita mulai semakin sering berbagi cerita.
+
+Tentang bagaimana harimu berjalan,
+tentang hal-hal yang membuat kita tertawa,
+tentang mimpi yang ingin dicapai,
+dan tentang banyak hal kecil lainnya.
+
+Mungkin bagi orang lain itu hanyalah percakapan biasa.
+
+Namun bagiku,
+setiap pesan darimu selalu memiliki arti.
+
+Aku mulai merasa nyaman saat berbicara denganmu.
+
+Aku mulai merasa tenang ketika mendengar kabarmu.
+
+Dan tanpa aku sadari,
+kamu menjadi salah satu bagian terbaik dari hariku.
+</p>
+
+<button onclick="nextPage()">
+Lanjut ✨
+</button>
+
+</div>
+
+</div>
+
+<!-- HALAMAN 4 -->
+
+<div class="page">
+
+<div class="card">
+
+<h2>Our Memories 📸</h2>
+
+<img src="kita4.jpeg">
+
+<p>
+Seiring berjalannya waktu,
+kita mulai menciptakan banyak kenangan bersama.
+
+Ada tawa yang masih aku ingat sampai sekarang.
+
+Ada cerita yang membuat kita tersenyum ketika mengingatnya.
+
+Ada juga momen ketika kita saling menguatkan
+saat salah satu sedang tidak baik-baik saja.
+
+Semua kenangan itu mungkin terlihat sederhana.
+
+Tetapi bagiku,
+setiap momen yang melibatkan kamu
+selalu terasa istimewa.
+
+Karena setiap kenangan tersebut
+menjadi bagian dari cerita kita.
+</p>
+
+<button onclick="nextPage()">
+Lanjut ✨
+</button>
+
+</div>
+
+</div>
+
+<!-- HALAMAN 5 -->
+
+<div class="page">
+
+<div class="card">
+
+<h2>About You 💙</h2>
+
+<img src="fotodia.jpeg">
+
+<p>
+Ada banyak alasan mengapa aku begitu menyayangimu.
+
+Aku suka caramu berbicara denganku.
+
+Aku suka bagaimana kamu membuatku merasa nyaman.
+
+Aku suka bagaimana kamu selalu berusaha
+menjadi pribadi yang lebih baik.
+
+Aku suka bagaimana kamu peduli,
+meskipun terkadang kamu tidak menyadarinya.
+
+Dan yang paling aku suka,
+adalah karena kamu menjadi dirimu sendiri.
+
+Tidak sempurna,
+tetapi selalu istimewa di mataku.
+
+Terima kasih karena sudah menjadi seseorang
+yang begitu berarti dalam hidupku.
+</p>
+
+<button onclick="nextPage()">
+Lanjut ✨
+</button>
+
+</div>
+
+</div>
+
+<!-- HALAMAN 6 -->
+
+<div class="page">
+
+<div class="card">
+
+<h2>Thank You 💌</h2>
+
+<img src="kita6.jpeg">
+
+<p>
+Terima kasih karena sudah hadir dalam hidupku.
+
+Terima kasih untuk semua perhatian yang kamu berikan.
+
+Terima kasih karena selalu meluangkan waktu
+untuk mendengarkan ceritaku.
+
+Terima kasih untuk setiap senyum yang kamu buat.
+
+Terima kasih untuk setiap kenangan yang kita ciptakan bersama.
+
+Mungkin aku tidak selalu pandai mengungkapkannya.
+
+Tetapi aku benar-benar bersyukur
+karena semesta mempertemukan aku denganmu.
+
+Kamu adalah salah satu alasan
+mengapa banyak hariku terasa lebih indah.
+</p>
+
+<button onclick="nextPage()">
+Lanjut ✨
+</button>
+
+</div>
+
+</div>
+
+<!-- HALAMAN 7 -->
+
+<div class="page">
+
+<div class="card">
+
+<h2>My Wishes For Us 🌙</h2>
+
+<img src="kita7.jpeg">
+
+<p>
+Aku tidak tahu bagaimana masa depan nanti.
+
+Aku tidak tahu cerita seperti apa
+yang masih akan kita lalui.
+
+Tetapi aku berharap kita bisa terus bersama
+menciptakan lebih banyak kenangan.
+
+Aku berharap kita selalu diberi kesehatan.
+
+Aku berharap kita selalu diberi kebahagiaan.
+
+Aku berharap kita bisa saling menjaga,
+saling mendukung,
+dan saling menguatkan.
+
+Tidak peduli seberapa sulit perjalanan yang akan datang,
+semoga kita tetap berjalan berdampingan.
+
+Karena bagiku,
+selama ada kamu,
+banyak hal terasa lebih mudah untuk dijalani.
+</p>
+
+<button onclick="nextPage()">
+Lanjut ✨
+</button>
+
+</div>
+
+</div>
+
+<!-- HALAMAN 8 -->
+
+<div class="page">
+
+<div class="card">
+
+<h1>Every Moment With You 🤍</h1>
+
+<img src="kita8.jpeg">
+
+<p>
+Dari akhir bulan Oktober
+hingga hari ini.
+
+Banyak hal yang telah kita lalui bersama.
+
+Banyak cerita yang telah kita tulis bersama.
+
+Dan aku berharap,
+cerita itu belum berakhir.
+
+Aku berharap masih ada banyak halaman baru
+yang akan kita isi bersama di masa depan.
+
+Terima kasih karena sudah menjadi bagian
+dari hidupku.
+
+Terima kasih karena sudah menjadi bagian
+dari kenangan terindahku.
+
+Setiap momen bersamamu
+adalah momen yang akan selalu aku simpan
+di dalam hati.
+
+🤍
+
+Aditya & Risma
+
+✨ Every Moment With You ✨
+</p>
+
+<button onclick="keluar()">
+Keluar 🤍
+</button>
+
+</div>
+
+</div>
+
+<script>
+
+let current=0;
+
+const pages=
+document.querySelectorAll('.page');
+
+function nextPage(){
+
+pages[current]
+.classList.remove('active');
+
+current++;
+
+if(current<pages.length){
+
+pages[current]
+.classList.add('active');
+
+}
+
+}
+
+/* 150 BINTANG JATUH */
+
+for(let i=0;i<150;i++){
+
+let star=
+document.createElement("div");
+
+star.className=
+"shooting-star";
+
+star.style.left=
+Math.random()*100+"%";
+
+star.style.animationDuration=
+(Math.random()*5+3)+"s";
+
+star.style.animationDelay=
+Math.random()*8+"s";
+
+document
+.getElementById("stars")
+.appendChild(star);
+
+}
+
+function startStory(){
+
+document.getElementById("bgm").play();
+
+nextPage();
+
+}
+
+function keluar(){
+
+document.body.innerHTML = `
+
+<div style="
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+background:linear-gradient(
+180deg,
+#020617,
+#0f172a,
+#172554,
+#1e3a8a
+);
+color:white;
+font-family:Poppins,sans-serif;
+text-align:center;
+padding:30px;
+">
+
+<h1 style="color:#dbeafe;">
+Thank You 🤍
+</h1>
+
+<p style="max-width:400px;line-height:2;">
+Terima kasih sudah membaca cerita kecil ini.
+
+Semoga setiap kenangan yang kita miliki
+selalu menjadi alasan untuk tersenyum.
+
+Aditya 🤍 Risma
+</p>
+
+</div>
+
+`;
+
+}
+
+</script>
+
+</body>
+</html>
